@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 01:21 UTC",
+  "generated_at": "2026-12-08 06:51 UTC",
   "latest_date": "2026-12-06",
   "btc_close": 46408.95,
   "btc_ma20": 57819.43,
@@ -954,53 +954,53 @@
     "available": true,
     "backtest_days": 365,
     "forward_window": 5,
-    "total_observations": 259,
+    "total_observations": 260,
     "cc_otm_pct": 10.0,
-    "baseline_put_wr_pct": 44.4,
+    "baseline_put_wr_pct": 44.2,
     "baseline_cc_wr_pct": 89.2,
     "summary": [
       {
         "id": 5,
         "name": "Calendar Premium",
         "wins": 30,
-        "losses": 27,
+        "losses": 28,
         "skips": 202,
-        "win_rate_pct": 52.6,
-        "avg_fwd_return": -0.75,
-        "sample_size": 57,
-        "baseline_wr_pct": 44.4,
-        "edge_pp": 8.2
+        "win_rate_pct": 51.7,
+        "avg_fwd_return": -1.05,
+        "sample_size": 58,
+        "baseline_wr_pct": 44.2,
+        "edge_pp": 7.5
       },
       {
         "id": 2,
         "name": "IVR Filter",
         "wins": 71,
-        "losses": 79,
+        "losses": 80,
         "skips": 109,
-        "win_rate_pct": 47.3,
-        "avg_fwd_return": -0.16,
-        "sample_size": 150,
-        "baseline_wr_pct": 44.4,
-        "edge_pp": 2.9
+        "win_rate_pct": 47.0,
+        "avg_fwd_return": -0.28,
+        "sample_size": 151,
+        "baseline_wr_pct": 44.2,
+        "edge_pp": 2.8
       },
       {
         "id": 4,
         "name": "Put Spread (Transition)",
         "wins": 79,
-        "losses": 89,
+        "losses": 90,
         "skips": 91,
-        "win_rate_pct": 47.0,
-        "avg_fwd_return": -0.74,
-        "sample_size": 168,
-        "baseline_wr_pct": 44.4,
-        "edge_pp": 2.6
+        "win_rate_pct": 46.7,
+        "avg_fwd_return": -0.84,
+        "sample_size": 169,
+        "baseline_wr_pct": 44.2,
+        "edge_pp": 2.5
       },
       {
         "id": 3,
         "name": "Covered Call (Bear)",
         "wins": 117,
         "losses": 14,
-        "skips": 128,
+        "skips": 129,
         "win_rate_pct": 89.3,
         "avg_fwd_return": -1.61,
         "sample_size": 131,
@@ -1011,39 +1011,16 @@
         "id": 1,
         "name": "Chop Transition",
         "wins": 23,
-        "losses": 29,
+        "losses": 30,
         "skips": 207,
-        "win_rate_pct": 44.2,
-        "avg_fwd_return": -2.77,
-        "sample_size": 52,
-        "baseline_wr_pct": 44.4,
-        "edge_pp": -0.2
+        "win_rate_pct": 43.4,
+        "avg_fwd_return": -3.06,
+        "sample_size": 53,
+        "baseline_wr_pct": 44.2,
+        "edge_pp": -0.8
       }
     ],
     "daily": [
-      {
-        "date": "2026-10-19",
-        "state": "Chop",
-        "bear_prob": 0.0,
-        "hvr": 39.4,
-        "fwd_return": 2.79,
-        "mstr_up": true,
-        "top_approach": 4,
-        "scores": {
-          "4": 65,
-          "2": 55,
-          "1": 21,
-          "5": 20,
-          "3": 10
-        },
-        "pcts": {
-          "4": 38.0,
-          "2": 32.2,
-          "1": 12.3,
-          "5": 11.7,
-          "3": 5.8
-        }
-      },
       {
         "date": "2026-10-20",
         "state": "Chop",
@@ -1709,6 +1686,29 @@
           "4": 14.9,
           "1": 13.7,
           "5": 11.9
+        }
+      },
+      {
+        "date": "2026-11-30",
+        "state": "Chop",
+        "bear_prob": 0.0,
+        "hvr": 38.4,
+        "fwd_return": -18.2,
+        "mstr_up": false,
+        "top_approach": 1,
+        "scores": {
+          "1": 60,
+          "4": 50,
+          "2": 45,
+          "5": 40,
+          "3": 25
+        },
+        "pcts": {
+          "1": 27.3,
+          "4": 22.7,
+          "2": 20.5,
+          "5": 18.2,
+          "3": 11.4
         }
       }
     ]
