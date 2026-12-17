@@ -1,180 +1,171 @@
 {
-  "generated_at": "2026-12-17 01:33 UTC",
-  "latest_date": "2026-12-15",
-  "btc_close": 44234.39,
-  "btc_ma20": 51463.04,
-  "btc_ma20_distance_pct": -14.05,
-  "realized_vol_7d": 69.73,
-  "momentum_3d_pct": -7.07,
-  "bear_prob_trend": "deteriorating",
+  "generated_at": "2026-12-17 17:41 UTC",
+  "latest_date": "2026-12-16",
+  "btc_close": 43988.54,
+  "btc_ma20": 50637.73,
+  "btc_ma20_distance_pct": -13.13,
+  "realized_vol_7d": 47.05,
+  "momentum_3d_pct": -7.56,
+  "bear_prob_trend": "improving",
   "bear_probs_5d": [
-    0.0,
-    0.0,
-    0.0003,
-    0.0,
-    0.0007
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9959
   ],
-  "current_state": "Bull",
-  "bull_probability": 0.9993,
+  "current_state": "Bear",
+  "bull_probability": 0.0041,
   "chop_probability": 0.0,
-  "bear_probability": 0.0007,
-  "state_confidence": 0.9993,
-  "days_in_current_state": 13,
+  "bear_probability": 0.9959,
+  "state_confidence": 0.9959,
+  "days_in_current_state": 14,
   "regime_change_alert": false,
   "transition_matrix": [
     [
-      0.8637,
-      0.0,
-      0.1363
+      0.9005,
+      0.0995,
+      0.0
     ],
     [
-      0.0103,
-      0.9201,
-      0.0696
+      0.0581,
+      0.9228,
+      0.019
     ],
     [
-      0.0243,
-      0.0983,
-      0.8773
+      0.0229,
+      0.039,
+      0.9381
     ]
   ],
   "transition_matrix_7d": [
     [
-      0.3967,
-      0.1582,
-      0.4451
+      0.5571,
+      0.4162,
+      0.0266
     ],
     [
-      0.0589,
-      0.6509,
-      0.2902
+      0.2493,
+      0.6611,
+      0.0896
     ],
     [
-      0.0915,
-      0.3866,
-      0.522
+      0.1327,
+      0.2158,
+      0.6515
     ]
   ],
   "forecast_horizon_days": 7,
   "regime_forecast": {
-    "bull": 0.3965,
-    "chop": 0.1584,
-    "bear": 0.4451
+    "bull": 0.1344,
+    "chop": 0.2166,
+    "bear": 0.649
   },
   "history": [
     {
-      "date": "2026-09-17",
-      "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.98,
-      "bear_prob": 0.02,
-      "close": 76403.77,
-      "ma20_distance": -2.06
-    },
-    {
       "date": "2026-09-18",
-      "state": "Bear",
-      "bull_prob": 0.0163,
+      "state": "Bull",
+      "bull_prob": 0.9997,
       "chop_prob": 0.0,
-      "bear_prob": 0.9837,
+      "bear_prob": 0.0003,
       "close": 80901.46,
       "ma20_distance": 3.53
     },
     {
       "date": "2026-09-19",
-      "state": "Bear",
-      "bull_prob": 0.0097,
+      "state": "Bull",
+      "bull_prob": 1.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.9903,
+      "bear_prob": 0.0,
       "close": 81233.68,
       "ma20_distance": 3.71
     },
     {
       "date": "2026-09-20",
-      "state": "Bear",
-      "bull_prob": 0.058,
+      "state": "Bull",
+      "bull_prob": 1.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.942,
+      "bear_prob": 0.0,
       "close": 81142.61,
       "ma20_distance": 3.43
     },
     {
       "date": "2026-09-21",
       "state": "Bull",
-      "bull_prob": 0.9974,
+      "bull_prob": 1.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.0026,
+      "bear_prob": 0.0,
       "close": 86602.91,
       "ma20_distance": 9.74
     },
     {
       "date": "2026-09-22",
       "state": "Bull",
-      "bull_prob": 0.9793,
+      "bull_prob": 1.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.0207,
+      "bear_prob": 0.0,
       "close": 86172.28,
       "ma20_distance": 8.59
     },
     {
       "date": "2026-09-23",
       "state": "Bull",
-      "bull_prob": 0.9604,
+      "bull_prob": 1.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.0396,
+      "bear_prob": 0.0,
       "close": 84383.01,
       "ma20_distance": 6.12
     },
     {
       "date": "2026-09-24",
       "state": "Bull",
-      "bull_prob": 0.6685,
+      "bull_prob": 1.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.3315,
+      "bear_prob": 0.0,
       "close": 84379.06,
       "ma20_distance": 5.81
     },
     {
       "date": "2026-09-25",
-      "state": "Bear",
-      "bull_prob": 0.0653,
+      "state": "Bull",
+      "bull_prob": 1.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.9347,
+      "bear_prob": 0.0,
       "close": 84034.92,
       "ma20_distance": 5.1
     },
     {
       "date": "2026-09-26",
-      "state": "Bear",
-      "bull_prob": 0.0034,
+      "state": "Bull",
+      "bull_prob": 1.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.9966,
+      "bear_prob": 0.0,
       "close": 84406.45,
       "ma20_distance": 5.29
     },
     {
       "date": "2026-09-27",
-      "state": "Bear",
-      "bull_prob": 0.0,
+      "state": "Bull",
+      "bull_prob": 1.0,
       "chop_prob": 0.0,
-      "bear_prob": 1.0,
+      "bear_prob": 0.0,
       "close": 84458.09,
       "ma20_distance": 5.01
     },
     {
       "date": "2026-09-28",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.9968,
-      "bear_prob": 0.0032,
+      "bull_prob": 0.0219,
+      "chop_prob": 0.9781,
+      "bear_prob": 0.0,
       "close": 83502.61,
       "ma20_distance": 3.49
     },
     {
       "date": "2026-09-29",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 1.0,
+      "bull_prob": 0.0002,
+      "chop_prob": 0.9998,
       "bear_prob": 0.0,
       "close": 83622.43,
       "ma20_distance": 3.3
@@ -191,8 +182,8 @@
     {
       "date": "2026-10-01",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 1.0,
+      "bull_prob": 0.0001,
+      "chop_prob": 0.9999,
       "bear_prob": 0.0,
       "close": 84853.1,
       "ma20_distance": 3.88
@@ -200,8 +191,8 @@
     {
       "date": "2026-10-02",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 1.0,
+      "bull_prob": 0.0002,
+      "chop_prob": 0.9998,
       "bear_prob": 0.0,
       "close": 84497.21,
       "ma20_distance": 2.99
@@ -218,8 +209,8 @@
     {
       "date": "2026-10-04",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 1.0,
+      "bull_prob": 0.0001,
+      "chop_prob": 0.9999,
       "bear_prob": 0.0,
       "close": 86480.3,
       "ma20_distance": 4.37
@@ -227,8 +218,8 @@
     {
       "date": "2026-10-05",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 1.0,
+      "bull_prob": 0.0001,
+      "chop_prob": 0.9999,
       "bear_prob": 0.0,
       "close": 85786.59,
       "ma20_distance": 2.9
@@ -236,8 +227,8 @@
     {
       "date": "2026-10-06",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 1.0,
+      "bull_prob": 0.0001,
+      "chop_prob": 0.9999,
       "bear_prob": 0.0,
       "close": 85557.56,
       "ma20_distance": 2.05
@@ -245,98 +236,98 @@
     {
       "date": "2026-10-07",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.9991,
-      "bear_prob": 0.0009,
+      "bull_prob": 0.0008,
+      "chop_prob": 0.9992,
+      "bear_prob": 0.0,
       "close": 83275.93,
       "ma20_distance": -1.07
     },
     {
       "date": "2026-10-08",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.9987,
-      "bear_prob": 0.0013,
+      "bull_prob": 0.0007,
+      "chop_prob": 0.9993,
+      "bear_prob": 0.0,
       "close": 81676.34,
       "ma20_distance": -3.02
     },
     {
       "date": "2026-10-09",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.9992,
-      "bear_prob": 0.0008,
+      "bull_prob": 0.0012,
+      "chop_prob": 0.9987,
+      "bear_prob": 0.0,
       "close": 82546.32,
       "ma20_distance": -2.06
     },
     {
       "date": "2026-10-10",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.9999,
-      "bear_prob": 0.0001,
+      "bull_prob": 0.0002,
+      "chop_prob": 0.9997,
+      "bear_prob": 0.0,
       "close": 82912.23,
       "ma20_distance": -1.73
     },
     {
       "date": "2026-10-11",
       "state": "Chop",
-      "bull_prob": 0.0,
+      "bull_prob": 0.0001,
       "chop_prob": 0.9999,
-      "bear_prob": 0.0001,
+      "bear_prob": 0.0,
       "close": 83679.47,
       "ma20_distance": -0.65
     },
     {
       "date": "2026-10-12",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.9996,
-      "bear_prob": 0.0004,
+      "bull_prob": 0.0003,
+      "chop_prob": 0.9997,
+      "bear_prob": 0.0,
       "close": 81762.56,
       "ma20_distance": -2.67
     },
     {
       "date": "2026-10-13",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.9981,
-      "bear_prob": 0.0019,
+      "bull_prob": 0.001,
+      "chop_prob": 0.999,
+      "bear_prob": 0.0,
       "close": 83095.12,
       "ma20_distance": -1.01
     },
     {
       "date": "2026-10-14",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.9992,
-      "bear_prob": 0.0008,
+      "bull_prob": 0.0004,
+      "chop_prob": 0.9996,
+      "bear_prob": 0.0,
       "close": 81562.49,
       "ma20_distance": -2.67
     },
     {
       "date": "2026-10-15",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.9987,
-      "bear_prob": 0.0013,
+      "bull_prob": 0.0009,
+      "chop_prob": 0.9991,
+      "bear_prob": 0.0,
       "close": 82141.46,
       "ma20_distance": -1.87
     },
     {
       "date": "2026-10-16",
       "state": "Chop",
-      "bull_prob": 0.0,
+      "bull_prob": 0.0001,
       "chop_prob": 0.9999,
-      "bear_prob": 0.0001,
+      "bear_prob": 0.0,
       "close": 81500.8,
       "ma20_distance": -2.47
     },
     {
       "date": "2026-10-17",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 1.0,
+      "bull_prob": 0.0001,
+      "chop_prob": 0.9999,
       "bear_prob": 0.0,
       "close": 81382.15,
       "ma20_distance": -2.43
@@ -344,8 +335,8 @@
     {
       "date": "2026-10-18",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 1.0,
+      "bull_prob": 0.0001,
+      "chop_prob": 0.9999,
       "bear_prob": 0.0,
       "close": 82017.6,
       "ma20_distance": -1.58
@@ -362,8 +353,8 @@
     {
       "date": "2026-10-20",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 1.0,
+      "bull_prob": 0.0001,
+      "chop_prob": 0.9999,
       "bear_prob": 0.0,
       "close": 82941.0,
       "ma20_distance": -0.33
@@ -371,8 +362,8 @@
     {
       "date": "2026-10-21",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 1.0,
+      "bull_prob": 0.0001,
+      "chop_prob": 0.9999,
       "bear_prob": 0.0,
       "close": 84011.97,
       "ma20_distance": 1.01
@@ -380,225 +371,225 @@
     {
       "date": "2026-10-22",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.9973,
-      "bear_prob": 0.0027,
+      "bull_prob": 0.0017,
+      "chop_prob": 0.9983,
+      "bear_prob": 0.0,
       "close": 81311.89,
       "ma20_distance": -2.05
     },
     {
       "date": "2026-10-23",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.9999,
-      "bear_prob": 0.0001,
+      "bull_prob": 0.0002,
+      "chop_prob": 0.9998,
+      "bear_prob": 0.0,
       "close": 81074.19,
       "ma20_distance": -2.12
     },
     {
       "date": "2026-10-24",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.9998,
-      "bear_prob": 0.0002,
+      "bull_prob": 0.0004,
+      "chop_prob": 0.9996,
+      "bear_prob": 0.0,
       "close": 80790.84,
       "ma20_distance": -2.12
     },
     {
       "date": "2026-10-25",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.9999,
-      "bear_prob": 0.0001,
+      "bull_prob": 0.0002,
+      "chop_prob": 0.9998,
+      "bear_prob": 0.0,
       "close": 80024.01,
       "ma20_distance": -2.71
     },
     {
       "date": "2026-10-26",
       "state": "Chop",
-      "bull_prob": 0.0,
+      "bull_prob": 0.0001,
       "chop_prob": 0.9999,
-      "bear_prob": 0.0001,
+      "bear_prob": 0.0,
       "close": 80006.66,
       "ma20_distance": -2.41
     },
     {
       "date": "2026-10-27",
       "state": "Chop",
-      "bull_prob": 0.0,
+      "bull_prob": 0.0001,
       "chop_prob": 0.9999,
-      "bear_prob": 0.0001,
+      "bear_prob": 0.0,
       "close": 80805.08,
       "ma20_distance": -1.28
     },
     {
       "date": "2026-10-28",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.9977,
-      "bear_prob": 0.0023,
+      "bull_prob": 0.0003,
+      "chop_prob": 0.9996,
+      "bear_prob": 0.0,
       "close": 81267.59,
       "ma20_distance": -0.69
     },
     {
       "date": "2026-10-29",
       "state": "Chop",
-      "bull_prob": 0.0003,
-      "chop_prob": 0.7112,
-      "bear_prob": 0.2886,
+      "bull_prob": 0.021,
+      "chop_prob": 0.9733,
+      "bear_prob": 0.0057,
       "close": 77775.11,
       "ma20_distance": -4.68
     },
     {
       "date": "2026-10-30",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.7288,
-      "bear_prob": 0.2712,
+      "bull_prob": 0.0173,
+      "chop_prob": 0.9786,
+      "bear_prob": 0.0041,
       "close": 77198.21,
       "ma20_distance": -5.06
     },
     {
       "date": "2026-10-31",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.9257,
-      "bear_prob": 0.0743,
+      "bull_prob": 0.0093,
+      "chop_prob": 0.9905,
+      "bear_prob": 0.0002,
       "close": 77434.75,
       "ma20_distance": -4.4
     },
     {
       "date": "2026-11-01",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.9609,
-      "bear_prob": 0.0391,
+      "bull_prob": 0.0014,
+      "chop_prob": 0.9986,
+      "bear_prob": 0.0,
       "close": 78248.45,
       "ma20_distance": -3.18
     },
     {
       "date": "2026-11-02",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.8844,
-      "bear_prob": 0.1156,
+      "bull_prob": 0.0092,
+      "chop_prob": 0.9908,
+      "bear_prob": 0.0,
       "close": 76677.3,
       "ma20_distance": -4.75
     },
     {
       "date": "2026-11-03",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.7283,
-      "bear_prob": 0.2717,
+      "bull_prob": 0.0708,
+      "chop_prob": 0.929,
+      "bear_prob": 0.0001,
       "close": 77345.05,
       "ma20_distance": -3.67
     },
     {
       "date": "2026-11-04",
-      "state": "Bear",
-      "bull_prob": 0.0069,
-      "chop_prob": 0.0,
-      "bear_prob": 0.9931,
+      "state": "Bull",
+      "bull_prob": 0.9957,
+      "chop_prob": 0.0001,
+      "bear_prob": 0.0042,
       "close": 80405.29,
       "ma20_distance": 0.25
     },
     {
       "date": "2026-11-05",
-      "state": "Bear",
-      "bull_prob": 0.0167,
+      "state": "Bull",
+      "bull_prob": 0.9962,
       "chop_prob": 0.0,
-      "bear_prob": 0.9833,
+      "bear_prob": 0.0038,
       "close": 75942.12,
       "ma20_distance": -4.98
     },
     {
       "date": "2026-11-06",
-      "state": "Bear",
-      "bull_prob": 0.0003,
-      "chop_prob": 0.0,
-      "bear_prob": 0.9997,
+      "state": "Bull",
+      "bull_prob": 0.9993,
+      "chop_prob": 0.0001,
+      "bear_prob": 0.0006,
       "close": 75746.93,
       "ma20_distance": -4.89
     },
     {
       "date": "2026-11-07",
-      "state": "Bear",
-      "bull_prob": 0.0003,
+      "state": "Bull",
+      "bull_prob": 1.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.9997,
+      "bear_prob": 0.0,
       "close": 75747.58,
       "ma20_distance": -4.52
     },
     {
       "date": "2026-11-08",
-      "state": "Bear",
-      "bull_prob": 0.0001,
-      "chop_prob": 0.0,
-      "bear_prob": 0.9999,
+      "state": "Bull",
+      "bull_prob": 0.9999,
+      "chop_prob": 0.0001,
+      "bear_prob": 0.0,
       "close": 74584.65,
       "ma20_distance": -5.55
     },
     {
       "date": "2026-11-09",
-      "state": "Bear",
-      "bull_prob": 0.0001,
-      "chop_prob": 0.0,
-      "bear_prob": 0.9999,
+      "state": "Bull",
+      "bull_prob": 0.9996,
+      "chop_prob": 0.0004,
+      "bear_prob": 0.0,
       "close": 75223.15,
       "ma20_distance": -4.27
     },
     {
       "date": "2026-11-10",
-      "state": "Bear",
-      "bull_prob": 0.0001,
-      "chop_prob": 0.0,
-      "bear_prob": 0.9999,
+      "state": "Bull",
+      "bull_prob": 0.9859,
+      "chop_prob": 0.014,
+      "bear_prob": 0.0,
       "close": 73720.12,
       "ma20_distance": -5.57
     },
     {
       "date": "2026-11-11",
-      "state": "Bear",
-      "bull_prob": 0.0,
-      "chop_prob": 0.0319,
-      "bear_prob": 0.9681,
+      "state": "Chop",
+      "bull_prob": 0.1285,
+      "chop_prob": 0.8714,
+      "bear_prob": 0.0001,
       "close": 73964.47,
       "ma20_distance": -4.81
     },
     {
       "date": "2026-11-12",
-      "state": "Bear",
-      "bull_prob": 0.0,
-      "chop_prob": 0.0563,
-      "bear_prob": 0.9437,
+      "state": "Chop",
+      "bull_prob": 0.0001,
+      "chop_prob": 0.833,
+      "bear_prob": 0.1669,
       "close": 71342.97,
       "ma20_distance": -7.6
     },
     {
       "date": "2026-11-13",
       "state": "Bear",
-      "bull_prob": 0.0001,
-      "chop_prob": 0.0002,
-      "bear_prob": 0.9997,
+      "bull_prob": 0.0,
+      "chop_prob": 0.0046,
+      "bear_prob": 0.9954,
       "close": 68249.27,
       "ma20_distance": -10.88
     },
     {
       "date": "2026-11-14",
       "state": "Bear",
-      "bull_prob": 0.0005,
+      "bull_prob": 0.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.9995,
+      "bear_prob": 1.0,
       "close": 64128.05,
       "ma20_distance": -15.39
     },
     {
       "date": "2026-11-15",
       "state": "Bear",
-      "bull_prob": 0.0005,
+      "bull_prob": 0.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.9995,
+      "bear_prob": 1.0,
       "close": 65305.06,
       "ma20_distance": -12.99
     },
@@ -641,18 +632,18 @@
     {
       "date": "2026-11-20",
       "state": "Bear",
-      "bull_prob": 0.0003,
+      "bull_prob": 0.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.9997,
+      "bear_prob": 1.0,
       "close": 58798.98,
       "ma20_distance": -17.19
     },
     {
       "date": "2026-11-21",
       "state": "Bear",
-      "bull_prob": 0.0001,
+      "bull_prob": 0.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.9999,
+      "bear_prob": 1.0,
       "close": 60094.09,
       "ma20_distance": -14.27
     },
@@ -677,62 +668,62 @@
     {
       "date": "2026-11-24",
       "state": "Bear",
-      "bull_prob": 0.0,
+      "bull_prob": 0.0006,
       "chop_prob": 0.0,
-      "bear_prob": 1.0,
+      "bear_prob": 0.9994,
       "close": 59747.77,
       "ma20_distance": -11.46
     },
     {
       "date": "2026-11-25",
       "state": "Bear",
-      "bull_prob": 0.0,
-      "chop_prob": 0.0,
-      "bear_prob": 1.0,
+      "bull_prob": 0.0095,
+      "chop_prob": 0.0056,
+      "bear_prob": 0.9849,
       "close": 60378.2,
       "ma20_distance": -9.48
     },
     {
       "date": "2026-11-26",
       "state": "Bear",
-      "bull_prob": 0.0,
-      "chop_prob": 0.018,
-      "bear_prob": 0.982,
+      "bull_prob": 0.0318,
+      "chop_prob": 0.3044,
+      "bear_prob": 0.6638,
       "close": 60494.71,
       "ma20_distance": -8.26
     },
     {
       "date": "2026-11-27",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.7148,
-      "bear_prob": 0.2852,
+      "bull_prob": 0.0052,
+      "chop_prob": 0.7675,
+      "bear_prob": 0.2273,
       "close": 59866.37,
       "ma20_distance": -8.1
     },
     {
       "date": "2026-11-28",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.9959,
-      "bear_prob": 0.0041,
+      "bull_prob": 0.0009,
+      "chop_prob": 0.9789,
+      "bear_prob": 0.0202,
       "close": 59321.42,
       "ma20_distance": -7.86
     },
     {
       "date": "2026-11-29",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.9999,
-      "bear_prob": 0.0001,
+      "bull_prob": 0.0002,
+      "chop_prob": 0.9989,
+      "bear_prob": 0.0009,
       "close": 59959.48,
       "ma20_distance": -5.75
     },
     {
       "date": "2026-11-30",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 0.9999,
+      "bull_prob": 0.0001,
+      "chop_prob": 0.9998,
       "bear_prob": 0.0001,
       "close": 59535.66,
       "ma20_distance": -5.36
@@ -740,9 +731,9 @@
     {
       "date": "2026-12-01",
       "state": "Chop",
-      "bull_prob": 0.0,
-      "chop_prob": 1.0,
-      "bear_prob": 0.0,
+      "bull_prob": 0.0001,
+      "chop_prob": 0.9988,
+      "bear_prob": 0.0012,
       "close": 59621.58,
       "ma20_distance": -4.13
     },
@@ -750,135 +741,144 @@
       "date": "2026-12-02",
       "state": "Chop",
       "bull_prob": 0.0,
-      "chop_prob": 0.9998,
-      "bear_prob": 0.0001,
+      "chop_prob": 0.9773,
+      "bear_prob": 0.0227,
       "close": 58867.99,
       "ma20_distance": -4.39
     },
     {
       "date": "2026-12-03",
-      "state": "Bull",
-      "bull_prob": 1.0,
+      "state": "Bear",
+      "bull_prob": 0.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.0,
+      "bear_prob": 1.0,
       "close": 52760.89,
       "ma20_distance": -13.21
     },
     {
       "date": "2026-12-04",
-      "state": "Bull",
-      "bull_prob": 1.0,
+      "state": "Bear",
+      "bull_prob": 0.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.0,
+      "bear_prob": 1.0,
       "close": 45358.29,
       "ma20_distance": -24.22
     },
     {
       "date": "2026-12-05",
-      "state": "Bull",
-      "bull_prob": 1.0,
+      "state": "Bear",
+      "bull_prob": 0.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.0,
+      "bear_prob": 1.0,
       "close": 43018.34,
       "ma20_distance": -26.77
     },
     {
       "date": "2026-12-06",
-      "state": "Bull",
-      "bull_prob": 1.0,
+      "state": "Bear",
+      "bull_prob": 0.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.0,
+      "bear_prob": 1.0,
       "close": 46408.95,
       "ma20_distance": -19.73
     },
     {
       "date": "2026-12-07",
-      "state": "Bull",
-      "bull_prob": 1.0,
+      "state": "Bear",
+      "bull_prob": 0.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.0,
+      "bear_prob": 1.0,
       "close": 47403.43,
       "ma20_distance": -16.76
     },
     {
       "date": "2026-12-08",
-      "state": "Bull",
-      "bull_prob": 1.0,
+      "state": "Bear",
+      "bull_prob": 0.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.0,
+      "bear_prob": 1.0,
       "close": 47297.52,
       "ma20_distance": -15.78
     },
     {
       "date": "2026-12-09",
-      "state": "Bull",
-      "bull_prob": 1.0,
+      "state": "Bear",
+      "bull_prob": 0.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.0,
+      "bear_prob": 1.0,
       "close": 50420.13,
       "ma20_distance": -9.29
     },
     {
       "date": "2026-12-10",
-      "state": "Bull",
-      "bull_prob": 1.0,
+      "state": "Bear",
+      "bull_prob": 0.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.0,
+      "bear_prob": 1.0,
       "close": 46876.63,
       "ma20_distance": -14.75
     },
     {
       "date": "2026-12-11",
-      "state": "Bull",
-      "bull_prob": 1.0,
+      "state": "Bear",
+      "bull_prob": 0.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.0,
+      "bear_prob": 1.0,
       "close": 46930.45,
       "ma20_distance": -13.62
     },
     {
       "date": "2026-12-12",
-      "state": "Bull",
-      "bull_prob": 1.0,
+      "state": "Bear",
+      "bull_prob": 0.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.0,
+      "bear_prob": 1.0,
       "close": 47602.06,
       "ma20_distance": -11.28
     },
     {
       "date": "2026-12-13",
-      "state": "Bull",
-      "bull_prob": 0.9997,
+      "state": "Bear",
+      "bull_prob": 0.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.0003,
+      "bear_prob": 1.0,
       "close": 47585.77,
       "ma20_distance": -10.17
     },
     {
       "date": "2026-12-14",
-      "state": "Bull",
-      "bull_prob": 1.0,
+      "state": "Bear",
+      "bull_prob": 0.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.0,
+      "bear_prob": 1.0,
       "close": 45696.64,
       "ma20_distance": -12.58
     },
     {
       "date": "2026-12-15",
-      "state": "Bull",
-      "bull_prob": 0.9993,
+      "state": "Bear",
+      "bull_prob": 0.0,
       "chop_prob": 0.0,
-      "bear_prob": 0.0007,
+      "bear_prob": 1.0,
       "close": 44234.39,
       "ma20_distance": -14.05
+    },
+    {
+      "date": "2026-12-16",
+      "state": "Bear",
+      "bull_prob": 0.0041,
+      "chop_prob": 0.0,
+      "bear_prob": 0.9959,
+      "close": 43988.54,
+      "ma20_distance": -13.13
     }
   ],
   "ivr": {
-    "hvr": 59.1,
-    "hv_30d": 93.3,
-    "hv_10d": 104.9,
+    "hvr": 56.7,
+    "hv_30d": 91.7,
+    "hv_10d": 104.5,
     "vol_trend": "stable",
-    "ivr_label": "Elevated (59)",
+    "ivr_label": "Elevated (57)",
     "premium_quality": "good",
     "sell_strategy": "Good zone \u2014 sell Chop/Bull",
     "hv_52w_high": 120.7,
@@ -886,68 +886,72 @@
   },
   "approaches_today": [
     {
-      "id": 2,
-      "name": "IVR Filter",
+      "id": 3,
+      "name": "Covered Call (Bear)",
       "score": 90,
-      "pct": 47.4,
-      "action": "Strong \u2014 HVR 59 in sell zone, regime supports entry",
+      "pct": 45.0,
+      "action": "Sell covered call 3\u20135% OTM \u2014 Bear day 14, HVR 57",
       "reasons": [
-        "HVR 59 in ideal 50\u201370 sweet spot",
-        "Bull regime \u2014 IVR filter most effective",
-        "Vol stable \u2014 premium holding"
+        "Bear regime day 14 \u2014 ideal for covered calls",
+        "Established Bear \u2014 call premium maximised",
+        "HVR 57 \u2014 call premium good",
+        "Bear prob 100% \u2014 downside protection confirmed"
       ],
-      "best_when": "HVR 50\u201370 + Bull or Chop regime",
+      "best_when": "Bear regime + HVR > 70 + hold MSTR shares",
       "recommended": true
     },
     {
       "id": 5,
       "name": "Calendar Premium",
       "score": 45,
-      "pct": 23.7,
+      "pct": 22.5,
       "action": "Possible \u2014 sell 30 DTE put while IV still elevated, plan to close at 50% profit",
       "reasons": [
-        "HVR 59 \u2014 30\u201345 DTE options priced attractively",
+        "HVR 57 \u2014 30\u201345 DTE options priced attractively",
         "Vol stable \u2014 30\u201345 DTE premium will decay without immediate crush"
       ],
       "best_when": "Bear just ended, HVR still elevated, sell 30\u201345 DTE",
       "recommended": false
     },
     {
-      "id": 3,
-      "name": "Covered Call (Bear)",
+      "id": 2,
+      "name": "IVR Filter",
       "score": 25,
-      "pct": 13.2,
-      "action": "Not applicable \u2014 not in Bear regime",
+      "pct": 12.5,
+      "action": "Skip \u2014 IVR conditions not met",
       "reasons": [
-        "Not in Bear \u2014 covered call suboptimal",
-        "HVR 59 \u2014 call premium good"
+        "HVR 57 in ideal 50\u201370 sweet spot",
+        "Bear regime \u2014 IVR filter says wait regardless of score",
+        "Vol stable \u2014 premium holding",
+        "Capped \u2014 Bear regime overrides IVR filter for puts"
       ],
-      "best_when": "Bear regime + HVR > 70 + hold MSTR shares",
+      "best_when": "HVR 50\u201370 + Bull or Chop regime",
+      "recommended": false
+    },
+    {
+      "id": 4,
+      "name": "Put Spread (Transition)",
+      "score": 25,
+      "pct": 12.5,
+      "action": "Consider spread \u2014 sells $125P / buys $115P for downside protection",
+      "reasons": [
+        "Vol stable \u2014 spread still adds downside protection",
+        "Bear prob still 100% \u2014 spread essential over naked put"
+      ],
+      "best_when": "Bear\u2192Chop transition + vol falling (IV crush imminent)",
       "recommended": false
     },
     {
       "id": 1,
       "name": "Chop Transition",
       "score": 15,
-      "pct": 7.9,
+      "pct": 7.5,
       "action": "Not applicable \u2014 regime not transitioning",
       "reasons": [
-        "HVR 59 in sweet spot \u2014 premium still juicy"
+        "Bear prob falling 0%",
+        "HVR 57 in sweet spot \u2014 premium still juicy"
       ],
       "best_when": "Bear prob falling 78%\u219245%, HVR 50\u201370",
-      "recommended": false
-    },
-    {
-      "id": 4,
-      "name": "Put Spread (Transition)",
-      "score": 15,
-      "pct": 7.9,
-      "action": "Not needed \u2014 regime clear enough for naked put or skip entirely",
-      "reasons": [
-        "Vol stable \u2014 spread still adds downside protection",
-        "Bull regime \u2014 naked put preferable to spread"
-      ],
-      "best_when": "Bear\u2192Chop transition + vol falling (IV crush imminent)",
       "recommended": false
     }
   ],
@@ -963,71 +967,71 @@
       {
         "id": 5,
         "name": "Calendar Premium",
-        "wins": 30,
+        "wins": 29,
         "losses": 30,
-        "skips": 199,
-        "win_rate_pct": 50.0,
-        "avg_fwd_return": -1.61,
-        "sample_size": 60,
+        "skips": 200,
+        "win_rate_pct": 49.2,
+        "avg_fwd_return": -1.89,
+        "sample_size": 59,
         "baseline_wr_pct": 44.0,
-        "edge_pp": 6.0
-      },
-      {
-        "id": 4,
-        "name": "Put Spread (Transition)",
-        "wins": 79,
-        "losses": 89,
-        "skips": 91,
-        "win_rate_pct": 47.0,
-        "avg_fwd_return": -0.88,
-        "sample_size": 168,
-        "baseline_wr_pct": 44.0,
-        "edge_pp": 3.0
-      },
-      {
-        "id": 1,
-        "name": "Chop Transition",
-        "wins": 24,
-        "losses": 29,
-        "skips": 206,
-        "win_rate_pct": 45.3,
-        "avg_fwd_return": -3.16,
-        "sample_size": 53,
-        "baseline_wr_pct": 44.0,
-        "edge_pp": 1.3
+        "edge_pp": 5.2
       },
       {
         "id": 2,
         "name": "IVR Filter",
-        "wins": 71,
-        "losses": 86,
-        "skips": 102,
-        "win_rate_pct": 45.2,
-        "avg_fwd_return": -0.77,
-        "sample_size": 157,
+        "wins": 101,
+        "losses": 111,
+        "skips": 47,
+        "win_rate_pct": 47.6,
+        "avg_fwd_return": -0.63,
+        "sample_size": 212,
         "baseline_wr_pct": 44.0,
-        "edge_pp": 1.2
+        "edge_pp": 3.6
       },
       {
         "id": 3,
         "name": "Covered Call (Bear)",
-        "wins": 111,
-        "losses": 14,
-        "skips": 134,
-        "win_rate_pct": 88.8,
-        "avg_fwd_return": -1.56,
-        "sample_size": 125,
+        "wins": 54,
+        "losses": 6,
+        "skips": 199,
+        "win_rate_pct": 90.0,
+        "avg_fwd_return": -2.77,
+        "sample_size": 60,
         "baseline_wr_pct": 89.2,
-        "edge_pp": -0.4
+        "edge_pp": 0.8
+      },
+      {
+        "id": 4,
+        "name": "Put Spread (Transition)",
+        "wins": 64,
+        "losses": 83,
+        "skips": 112,
+        "win_rate_pct": 43.5,
+        "avg_fwd_return": -1.44,
+        "sample_size": 147,
+        "baseline_wr_pct": 44.0,
+        "edge_pp": -0.5
+      },
+      {
+        "id": 1,
+        "name": "Chop Transition",
+        "wins": 2,
+        "losses": 10,
+        "skips": 247,
+        "win_rate_pct": 16.7,
+        "avg_fwd_return": -12.77,
+        "sample_size": 12,
+        "baseline_wr_pct": 44.0,
+        "edge_pp": -27.3
       }
     ],
     "daily": [
       {
-        "date": "2026-10-28",
+        "date": "2026-10-29",
         "state": "Chop",
-        "bear_prob": 0.001,
-        "hvr": 41.4,
-        "fwd_return": -1.8,
+        "bear_prob": 0.053,
+        "hvr": 40.6,
+        "fwd_return": -8.7,
         "mstr_up": false,
         "top_approach": 4,
         "scores": {
@@ -1046,149 +1050,264 @@
         }
       },
       {
-        "date": "2026-10-29",
+        "date": "2026-10-30",
         "state": "Chop",
-        "bear_prob": 0.392,
-        "hvr": 40.6,
-        "fwd_return": -8.7,
+        "bear_prob": 0.077,
+        "hvr": 22.4,
+        "fwd_return": -1.21,
         "mstr_up": false,
         "top_approach": 4,
         "scores": {
-          "4": 85,
-          "1": 45,
-          "2": 45,
+          "4": 65,
+          "2": 40,
+          "1": 20,
           "5": 20,
           "3": 10
         },
         "pcts": {
-          "4": 41.5,
-          "1": 22.0,
-          "2": 22.0,
-          "5": 9.8,
-          "3": 4.9
-        }
-      },
-      {
-        "date": "2026-10-30",
-        "state": "Bear",
-        "bear_prob": 0.719,
-        "hvr": 22.4,
-        "fwd_return": -1.21,
-        "mstr_up": false,
-        "top_approach": 3,
-        "scores": {
-          "3": 60,
-          "4": 25,
-          "5": 20,
-          "2": 15,
-          "1": 0
-        },
-        "pcts": {
-          "3": 50.0,
-          "4": 20.8,
-          "5": 16.7,
-          "2": 12.5,
-          "1": 0.0
+          "4": 41.9,
+          "2": 25.8,
+          "1": 12.9,
+          "5": 12.9,
+          "3": 6.5
         }
       },
       {
         "date": "2026-11-02",
         "state": "Chop",
-        "bear_prob": 0.052,
+        "bear_prob": 0.001,
         "hvr": 12.4,
         "fwd_return": -3.95,
         "mstr_up": false,
-        "top_approach": 1,
+        "top_approach": 4,
         "scores": {
-          "1": 53,
           "4": 50,
-          "5": 40,
           "2": 30,
-          "3": 25
+          "1": 25,
+          "3": 10,
+          "5": 5
         },
         "pcts": {
-          "1": 26.8,
-          "4": 25.3,
-          "5": 20.2,
-          "2": 15.2,
-          "3": 12.6
+          "4": 41.7,
+          "2": 25.0,
+          "1": 20.8,
+          "3": 8.3,
+          "5": 4.2
         }
       },
       {
         "date": "2026-11-03",
         "state": "Chop",
-        "bear_prob": 0.029,
+        "bear_prob": 0.0,
         "hvr": 14.4,
         "fwd_return": -10.74,
         "mstr_up": false,
         "top_approach": 4,
         "scores": {
           "4": 65,
-          "1": 60,
-          "5": 55,
           "2": 40,
-          "3": 25
+          "1": 27,
+          "5": 20,
+          "3": 10
         },
         "pcts": {
-          "4": 26.5,
-          "1": 24.5,
-          "5": 22.4,
-          "2": 16.3,
-          "3": 10.2
+          "4": 40.1,
+          "2": 24.7,
+          "1": 16.7,
+          "5": 12.3,
+          "3": 6.2
         }
       },
       {
         "date": "2026-11-04",
-        "state": "Bear",
-        "bear_prob": 0.988,
+        "state": "Bull",
+        "bear_prob": 0.015,
         "hvr": 16.9,
         "fwd_return": -14.16,
         "mstr_up": false,
-        "top_approach": 3,
+        "top_approach": 2,
         "scores": {
-          "3": 60,
-          "4": 25,
+          "2": 45,
           "5": 20,
-          "2": 15,
+          "4": 15,
+          "3": 10,
           "1": 0
         },
         "pcts": {
-          "3": 50.0,
-          "4": 20.8,
-          "5": 16.7,
-          "2": 12.5,
+          "2": 50.0,
+          "5": 22.2,
+          "4": 16.7,
+          "3": 11.1,
           "1": 0.0
         }
       },
       {
         "date": "2026-11-05",
-        "state": "Bear",
-        "bear_prob": 0.903,
+        "state": "Bull",
+        "bear_prob": 0.111,
         "hvr": 24.3,
         "fwd_return": -11.52,
         "mstr_up": false,
-        "top_approach": 3,
+        "top_approach": 2,
         "scores": {
-          "3": 60,
-          "4": 25,
+          "2": 45,
           "5": 20,
-          "2": 15,
+          "4": 15,
+          "3": 10,
           "1": 0
         },
         "pcts": {
-          "3": 50.0,
-          "4": 20.8,
-          "5": 16.7,
-          "2": 12.5,
+          "2": 50.0,
+          "5": 22.2,
+          "4": 16.7,
+          "3": 11.1,
           "1": 0.0
         }
       },
       {
         "date": "2026-11-06",
-        "state": "Bear",
-        "bear_prob": 0.998,
+        "state": "Bull",
+        "bear_prob": 0.023,
         "hvr": 24.2,
         "fwd_return": -13.43,
+        "mstr_up": false,
+        "top_approach": 2,
+        "scores": {
+          "2": 45,
+          "5": 20,
+          "4": 15,
+          "3": 10,
+          "1": 0
+        },
+        "pcts": {
+          "2": 50.0,
+          "5": 22.2,
+          "4": 16.7,
+          "3": 11.1,
+          "1": 0.0
+        }
+      },
+      {
+        "date": "2026-11-09",
+        "state": "Bull",
+        "bear_prob": 0.0,
+        "hvr": 24.6,
+        "fwd_return": -17.96,
+        "mstr_up": false,
+        "top_approach": 2,
+        "scores": {
+          "2": 45,
+          "5": 20,
+          "4": 15,
+          "1": 11,
+          "3": 10
+        },
+        "pcts": {
+          "2": 44.6,
+          "5": 19.8,
+          "4": 14.9,
+          "1": 10.9,
+          "3": 9.9
+        }
+      },
+      {
+        "date": "2026-11-10",
+        "state": "Bull",
+        "bear_prob": 0.0,
+        "hvr": 25.3,
+        "fwd_return": -20.29,
+        "mstr_up": false,
+        "top_approach": 2,
+        "scores": {
+          "2": 45,
+          "5": 20,
+          "4": 15,
+          "3": 10,
+          "1": 2
+        },
+        "pcts": {
+          "2": 48.9,
+          "5": 21.7,
+          "4": 16.3,
+          "3": 10.9,
+          "1": 2.2
+        }
+      },
+      {
+        "date": "2026-11-11",
+        "state": "Bull",
+        "bear_prob": 0.0,
+        "hvr": 25.5,
+        "fwd_return": -26.18,
+        "mstr_up": false,
+        "top_approach": 2,
+        "scores": {
+          "2": 45,
+          "5": 20,
+          "4": 15,
+          "3": 10,
+          "1": 0
+        },
+        "pcts": {
+          "2": 50.0,
+          "5": 22.2,
+          "4": 16.7,
+          "3": 11.1,
+          "1": 0.0
+        }
+      },
+      {
+        "date": "2026-11-12",
+        "state": "Chop",
+        "bear_prob": 0.003,
+        "hvr": 25.5,
+        "fwd_return": -24.72,
+        "mstr_up": false,
+        "top_approach": 4,
+        "scores": {
+          "4": 65,
+          "5": 55,
+          "2": 40,
+          "3": 25,
+          "1": 20
+        },
+        "pcts": {
+          "4": 31.7,
+          "5": 26.8,
+          "2": 19.5,
+          "3": 12.2,
+          "1": 9.8
+        }
+      },
+      {
+        "date": "2026-11-13",
+        "state": "Bear",
+        "bear_prob": 0.691,
+        "hvr": 25.6,
+        "fwd_return": -30.3,
+        "mstr_up": false,
+        "top_approach": 3,
+        "scores": {
+          "3": 60,
+          "4": 25,
+          "5": 20,
+          "2": 15,
+          "1": 10
+        },
+        "pcts": {
+          "3": 46.2,
+          "4": 19.2,
+          "5": 15.4,
+          "2": 11.5,
+          "1": 7.7
+        }
+      },
+      {
+        "date": "2026-11-16",
+        "state": "Bear",
+        "bear_prob": 0.998,
+        "hvr": 27.9,
+        "fwd_return": -18.08,
         "mstr_up": false,
         "top_approach": 3,
         "scores": {
@@ -1203,151 +1322,13 @@
           "4": 20.8,
           "5": 16.7,
           "2": 12.5,
-          "1": 0.0
-        }
-      },
-      {
-        "date": "2026-11-09",
-        "state": "Bear",
-        "bear_prob": 1.0,
-        "hvr": 24.6,
-        "fwd_return": -17.96,
-        "mstr_up": false,
-        "top_approach": 3,
-        "scores": {
-          "3": 75,
-          "4": 25,
-          "5": 20,
-          "2": 15,
-          "1": 0
-        },
-        "pcts": {
-          "3": 55.6,
-          "4": 18.5,
-          "5": 14.8,
-          "2": 11.1,
-          "1": 0.0
-        }
-      },
-      {
-        "date": "2026-11-10",
-        "state": "Bear",
-        "bear_prob": 0.999,
-        "hvr": 25.3,
-        "fwd_return": -20.29,
-        "mstr_up": false,
-        "top_approach": 3,
-        "scores": {
-          "3": 75,
-          "4": 25,
-          "5": 20,
-          "2": 15,
-          "1": 0
-        },
-        "pcts": {
-          "3": 55.6,
-          "4": 18.5,
-          "5": 14.8,
-          "2": 11.1,
-          "1": 0.0
-        }
-      },
-      {
-        "date": "2026-11-11",
-        "state": "Bear",
-        "bear_prob": 0.919,
-        "hvr": 25.5,
-        "fwd_return": -26.18,
-        "mstr_up": false,
-        "top_approach": 3,
-        "scores": {
-          "3": 75,
-          "4": 25,
-          "5": 20,
-          "2": 15,
-          "1": 7
-        },
-        "pcts": {
-          "3": 52.8,
-          "4": 17.6,
-          "5": 14.1,
-          "2": 10.6,
-          "1": 4.9
-        }
-      },
-      {
-        "date": "2026-11-12",
-        "state": "Bear",
-        "bear_prob": 0.572,
-        "hvr": 25.5,
-        "fwd_return": -24.72,
-        "mstr_up": false,
-        "top_approach": 3,
-        "scores": {
-          "3": 60,
-          "4": 60,
-          "1": 50,
-          "2": 25,
-          "5": 20
-        },
-        "pcts": {
-          "3": 27.9,
-          "4": 27.9,
-          "1": 23.3,
-          "2": 11.6,
-          "5": 9.3
-        }
-      },
-      {
-        "date": "2026-11-13",
-        "state": "Bear",
-        "bear_prob": 0.997,
-        "hvr": 25.6,
-        "fwd_return": -30.3,
-        "mstr_up": false,
-        "top_approach": 3,
-        "scores": {
-          "3": 75,
-          "4": 25,
-          "5": 20,
-          "2": 15,
-          "1": 0
-        },
-        "pcts": {
-          "3": 55.6,
-          "4": 18.5,
-          "5": 14.8,
-          "2": 11.1,
-          "1": 0.0
-        }
-      },
-      {
-        "date": "2026-11-16",
-        "state": "Bear",
-        "bear_prob": 1.0,
-        "hvr": 27.9,
-        "fwd_return": -18.08,
-        "mstr_up": false,
-        "top_approach": 3,
-        "scores": {
-          "3": 75,
-          "4": 25,
-          "5": 20,
-          "2": 15,
-          "1": 0
-        },
-        "pcts": {
-          "3": 55.6,
-          "4": 18.5,
-          "5": 14.8,
-          "2": 11.1,
           "1": 0.0
         }
       },
       {
         "date": "2026-11-17",
         "state": "Bear",
-        "bear_prob": 1.0,
+        "bear_prob": 0.999,
         "hvr": 29.7,
         "fwd_return": -19.64,
         "mstr_up": false,
@@ -1370,7 +1351,7 @@
       {
         "date": "2026-11-18",
         "state": "Bear",
-        "bear_prob": 1.0,
+        "bear_prob": 0.999,
         "hvr": 29.4,
         "fwd_return": -11.47,
         "mstr_up": false,
@@ -1393,7 +1374,7 @@
       {
         "date": "2026-11-19",
         "state": "Bear",
-        "bear_prob": 1.0,
+        "bear_prob": 0.999,
         "hvr": 30.1,
         "fwd_return": -5.24,
         "mstr_up": false,
@@ -1416,7 +1397,7 @@
       {
         "date": "2026-11-20",
         "state": "Bear",
-        "bear_prob": 0.998,
+        "bear_prob": 1.0,
         "hvr": 34.0,
         "fwd_return": 2.25,
         "mstr_up": true,
@@ -1462,7 +1443,7 @@
       {
         "date": "2026-11-24",
         "state": "Bear",
-        "bear_prob": 1.0,
+        "bear_prob": 0.998,
         "hvr": 45.6,
         "fwd_return": 8.28,
         "mstr_up": true,
@@ -1485,7 +1466,7 @@
       {
         "date": "2026-11-25",
         "state": "Bear",
-        "bear_prob": 1.0,
+        "bear_prob": 0.994,
         "hvr": 46.3,
         "fwd_return": -11.26,
         "mstr_up": false,
@@ -1508,7 +1489,7 @@
       {
         "date": "2026-11-26",
         "state": "Bear",
-        "bear_prob": 0.997,
+        "bear_prob": 0.947,
         "hvr": 46.3,
         "fwd_return": -21.1,
         "mstr_up": false,
@@ -1518,20 +1499,20 @@
           "2": 25,
           "4": 25,
           "5": 20,
-          "1": 0
+          "1": 5
         },
         "pcts": {
-          "3": 51.7,
-          "2": 17.2,
-          "4": 17.2,
-          "5": 13.8,
-          "1": 0.0
+          "3": 50.0,
+          "2": 16.7,
+          "4": 16.7,
+          "5": 13.3,
+          "1": 3.3
         }
       },
       {
         "date": "2026-11-27",
         "state": "Bear",
-        "bear_prob": 0.786,
+        "bear_prob": 0.857,
         "hvr": 43.2,
         "fwd_return": -21.1,
         "mstr_up": false,
@@ -1540,15 +1521,15 @@
           "3": 75,
           "2": 25,
           "4": 25,
-          "1": 21,
-          "5": 20
+          "5": 20,
+          "1": 14
         },
         "pcts": {
-          "3": 45.2,
-          "2": 15.1,
-          "4": 15.1,
-          "1": 12.7,
-          "5": 12.0
+          "3": 47.2,
+          "2": 15.7,
+          "4": 15.7,
+          "5": 12.6,
+          "1": 8.8
         }
       },
       {
@@ -1577,7 +1558,7 @@
       {
         "date": "2026-12-01",
         "state": "Chop",
-        "bear_prob": 0.0,
+        "bear_prob": 0.001,
         "hvr": 44.6,
         "fwd_return": -24.58,
         "mstr_up": false,
@@ -1604,122 +1585,145 @@
         "hvr": 41.4,
         "fwd_return": -16.52,
         "mstr_up": false,
-        "top_approach": 4,
+        "top_approach": 1,
         "scores": {
+          "1": 51,
           "4": 50,
           "2": 45,
           "5": 40,
-          "3": 25,
-          "1": 23
+          "3": 25
         },
         "pcts": {
-          "4": 27.3,
-          "2": 24.6,
-          "5": 21.9,
-          "3": 13.7,
-          "1": 12.6
+          "1": 24.2,
+          "4": 23.7,
+          "2": 21.3,
+          "5": 19.0,
+          "3": 11.8
         }
       },
       {
         "date": "2026-12-03",
-        "state": "Bull",
-        "bear_prob": 0.0,
+        "state": "Bear",
+        "bear_prob": 1.0,
         "hvr": 48.4,
         "fwd_return": -9.34,
         "mstr_up": false,
-        "top_approach": 2,
+        "top_approach": 3,
         "scores": {
-          "2": 50,
-          "3": 10,
+          "3": 60,
+          "2": 20,
+          "4": 10,
           "5": 5,
-          "1": 0,
-          "4": 0
+          "1": 0
         },
         "pcts": {
-          "2": 76.9,
-          "3": 15.4,
-          "5": 7.7,
-          "1": 0.0,
-          "4": 0.0
+          "3": 63.2,
+          "2": 21.1,
+          "4": 10.5,
+          "5": 5.3,
+          "1": 0.0
         }
       },
       {
         "date": "2026-12-04",
-        "state": "Bull",
-        "bear_prob": 0.0,
+        "state": "Bear",
+        "bear_prob": 1.0,
         "hvr": 51.3,
         "fwd_return": -6.58,
         "mstr_up": false,
-        "top_approach": 2,
+        "top_approach": 3,
         "scores": {
-          "2": 80,
+          "3": 75,
           "5": 30,
-          "3": 25,
+          "2": 25,
           "1": 15,
-          "4": 0
+          "4": 10
         },
         "pcts": {
-          "2": 53.3,
-          "5": 20.0,
-          "3": 16.7,
-          "1": 10.0,
-          "4": 0.0
+          "3": 48.4,
+          "5": 19.4,
+          "2": 16.1,
+          "1": 9.7,
+          "4": 6.5
         }
       },
       {
         "date": "2026-12-07",
-        "state": "Bull",
-        "bear_prob": 0.0,
+        "state": "Bear",
+        "bear_prob": 1.0,
         "hvr": 51.7,
         "fwd_return": -9.25,
         "mstr_up": false,
-        "top_approach": 2,
+        "top_approach": 3,
         "scores": {
-          "2": 80,
+          "3": 90,
           "5": 30,
-          "3": 25,
+          "2": 25,
           "1": 15,
-          "4": 0
+          "4": 10
         },
         "pcts": {
-          "2": 53.3,
-          "5": 20.0,
-          "3": 16.7,
-          "1": 10.0,
-          "4": 0.0
+          "3": 52.9,
+          "5": 17.6,
+          "2": 14.7,
+          "1": 8.8,
+          "4": 5.9
         }
       },
       {
         "date": "2026-12-08",
-        "state": "Bull",
-        "bear_prob": 0.0,
+        "state": "Bear",
+        "bear_prob": 1.0,
         "hvr": 51.6,
         "fwd_return": -11.86,
         "mstr_up": false,
-        "top_approach": 2,
+        "top_approach": 3,
         "scores": {
-          "2": 80,
+          "3": 90,
           "5": 30,
-          "3": 25,
+          "2": 25,
           "1": 15,
-          "4": 0
+          "4": 10
         },
         "pcts": {
-          "2": 53.3,
-          "5": 20.0,
-          "3": 16.7,
-          "1": 10.0,
-          "4": 0.0
+          "3": 52.9,
+          "5": 17.6,
+          "2": 14.7,
+          "1": 8.8,
+          "4": 5.9
+        }
+      },
+      {
+        "date": "2026-12-09",
+        "state": "Bear",
+        "bear_prob": 1.0,
+        "hvr": 59.6,
+        "fwd_return": -23.5,
+        "mstr_up": false,
+        "top_approach": 3,
+        "scores": {
+          "3": 90,
+          "5": 30,
+          "2": 25,
+          "1": 15,
+          "4": 10
+        },
+        "pcts": {
+          "3": 52.9,
+          "5": 17.6,
+          "2": 14.7,
+          "1": 8.8,
+          "4": 5.9
         }
       }
     ]
   },
   "recommendation": {
-    "signal": "GREEN",
-    "action": "Safe to sell puts at max pain \u2014 elevated premium",
-    "strike_adj": "At max pain strike",
-    "caution": "Monitor Bear prob > 20%. \u2705 HVR 59 \u2014 premium elevated",
-    "covered_call": "\u274c Skip covered call \u2014 want upside exposure in Bull",
-    "ivr_note": "\u2705 HVR 59 \u2014 premium elevated"
+    "signal": "ORANGE",
+    "action": "No new puts \u2014 covered call viable if you hold shares",
+    "strike_adj": "Covered call 4\u20136% OTM",
+    "caution": "Bear day 14. \u2705 HVR 57 \u2014 premium elevated",
+    "covered_call": "\ud83d\udfe1 Covered call viable \u2014 HVR 57",
+    "ivr_note": "\u2705 HVR 57 \u2014 premium elevated"
   }
 }
