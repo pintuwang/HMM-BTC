@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-21 21:01",
-  "trading_days_logged": 56,
+  "generated_utc": "2026-12-22 19:14",
+  "trading_days_logged": 57,
   "ratio_definition": "IV solved from the BID / 30-day realized vol (seller's view)",
   "calls": {
     "description": "OTM calls, strike ABOVE spot \u2014 covered-call side",
@@ -11,44 +11,44 @@
     },
     "levels": {
       "10pct_OTM": {
-        "latest_date": "2026-12-21",
-        "latest_iv_hv_ratio_bid": 0.953,
-        "latest_iv_hv_ratio_mid": 0.965,
-        "mean_iv_hv_ratio_bid_all": 1.056,
-        "mean_iv_hv_ratio_bid_20d": 1.254,
-        "mean_iv_hv_ratio_bid_live_only": 1.013,
-        "n_valid": 56,
-        "n_live": 37
+        "latest_date": "2026-12-22",
+        "latest_iv_hv_ratio_bid": 0.87,
+        "latest_iv_hv_ratio_mid": 0.886,
+        "mean_iv_hv_ratio_bid_all": 1.053,
+        "mean_iv_hv_ratio_bid_20d": 1.228,
+        "mean_iv_hv_ratio_bid_live_only": 1.01,
+        "n_valid": 57,
+        "n_live": 38
       },
       "15pct_OTM": {
-        "latest_date": "2026-12-21",
-        "latest_iv_hv_ratio_bid": 0.949,
-        "latest_iv_hv_ratio_mid": 0.976,
-        "mean_iv_hv_ratio_bid_all": 1.067,
-        "mean_iv_hv_ratio_bid_20d": 1.239,
-        "mean_iv_hv_ratio_bid_live_only": 1.025,
-        "n_valid": 56,
-        "n_live": 37
+        "latest_date": "2026-12-22",
+        "latest_iv_hv_ratio_bid": 0.884,
+        "latest_iv_hv_ratio_mid": 0.905,
+        "mean_iv_hv_ratio_bid_all": 1.064,
+        "mean_iv_hv_ratio_bid_20d": 1.215,
+        "mean_iv_hv_ratio_bid_live_only": 1.021,
+        "n_valid": 57,
+        "n_live": 38
       },
       "20pct_OTM": {
-        "latest_date": "2026-12-21",
-        "latest_iv_hv_ratio_bid": 0.965,
-        "latest_iv_hv_ratio_mid": 0.981,
-        "mean_iv_hv_ratio_bid_all": 1.085,
-        "mean_iv_hv_ratio_bid_20d": 1.243,
-        "mean_iv_hv_ratio_bid_live_only": 1.051,
-        "n_valid": 56,
-        "n_live": 37
+        "latest_date": "2026-12-22",
+        "latest_iv_hv_ratio_bid": 0.907,
+        "latest_iv_hv_ratio_mid": 0.923,
+        "mean_iv_hv_ratio_bid_all": 1.082,
+        "mean_iv_hv_ratio_bid_20d": 1.221,
+        "mean_iv_hv_ratio_bid_live_only": 1.047,
+        "n_valid": 57,
+        "n_live": 38
       },
       "25pct_OTM": {
-        "latest_date": "2026-12-21",
-        "latest_iv_hv_ratio_bid": 0.969,
-        "latest_iv_hv_ratio_mid": 1.018,
-        "mean_iv_hv_ratio_bid_all": 1.112,
-        "mean_iv_hv_ratio_bid_20d": 1.25,
-        "mean_iv_hv_ratio_bid_live_only": 1.077,
-        "n_valid": 55,
-        "n_live": 37
+        "latest_date": "2026-12-22",
+        "latest_iv_hv_ratio_bid": 0.849,
+        "latest_iv_hv_ratio_mid": 0.927,
+        "mean_iv_hv_ratio_bid_all": 1.107,
+        "mean_iv_hv_ratio_bid_20d": 1.224,
+        "mean_iv_hv_ratio_bid_live_only": 1.071,
+        "n_valid": 56,
+        "n_live": 38
       }
     }
   },
@@ -57,44 +57,44 @@
     "breakeven_from_backtest": null,
     "levels": {
       "10pct_OTM": {
-        "latest_date": "2026-12-21",
-        "latest_iv_hv_ratio_bid": 1.041,
-        "latest_iv_hv_ratio_mid": 1.056,
-        "mean_iv_hv_ratio_bid_all": 1.173,
-        "mean_iv_hv_ratio_bid_20d": 1.442,
-        "mean_iv_hv_ratio_bid_live_only": 1.096,
-        "n_valid": 53,
-        "n_live": 37
+        "latest_date": "2026-12-22",
+        "latest_iv_hv_ratio_bid": 0.972,
+        "latest_iv_hv_ratio_mid": 0.999,
+        "mean_iv_hv_ratio_bid_all": 1.17,
+        "mean_iv_hv_ratio_bid_20d": 1.409,
+        "mean_iv_hv_ratio_bid_live_only": 1.092,
+        "n_valid": 54,
+        "n_live": 38
       },
       "15pct_OTM": {
-        "latest_date": "2026-12-21",
-        "latest_iv_hv_ratio_bid": 1.111,
-        "latest_iv_hv_ratio_mid": 1.121,
-        "mean_iv_hv_ratio_bid_all": 1.253,
-        "mean_iv_hv_ratio_bid_20d": 1.542,
-        "mean_iv_hv_ratio_bid_live_only": 1.177,
+        "latest_date": "2026-12-22",
+        "latest_iv_hv_ratio_bid": 1.054,
+        "latest_iv_hv_ratio_mid": 1.068,
+        "mean_iv_hv_ratio_bid_all": 1.249,
+        "mean_iv_hv_ratio_bid_20d": 1.5,
+        "mean_iv_hv_ratio_bid_live_only": 1.174,
+        "n_valid": 54,
+        "n_live": 38
+      },
+      "20pct_OTM": {
+        "latest_date": "2026-12-22",
+        "latest_iv_hv_ratio_bid": 1.085,
+        "latest_iv_hv_ratio_mid": 1.162,
+        "mean_iv_hv_ratio_bid_all": 1.371,
+        "mean_iv_hv_ratio_bid_20d": 1.6,
+        "mean_iv_hv_ratio_bid_live_only": 1.302,
         "n_valid": 53,
         "n_live": 37
       },
-      "20pct_OTM": {
-        "latest_date": "2026-12-21",
-        "latest_iv_hv_ratio_bid": 1.191,
-        "latest_iv_hv_ratio_mid": 1.205,
-        "mean_iv_hv_ratio_bid_all": 1.376,
-        "mean_iv_hv_ratio_bid_20d": 1.651,
-        "mean_iv_hv_ratio_bid_live_only": 1.308,
-        "n_valid": 52,
-        "n_live": 36
-      },
       "25pct_OTM": {
-        "latest_date": "2026-12-21",
-        "latest_iv_hv_ratio_bid": 1.283,
-        "latest_iv_hv_ratio_mid": 1.312,
-        "mean_iv_hv_ratio_bid_all": 1.521,
-        "mean_iv_hv_ratio_bid_20d": 1.784,
-        "mean_iv_hv_ratio_bid_live_only": 1.483,
-        "n_valid": 52,
-        "n_live": 36
+        "latest_date": "2026-12-22",
+        "latest_iv_hv_ratio_bid": 1.199,
+        "latest_iv_hv_ratio_mid": 1.27,
+        "mean_iv_hv_ratio_bid_all": 1.515,
+        "mean_iv_hv_ratio_bid_20d": 1.726,
+        "mean_iv_hv_ratio_bid_live_only": 1.475,
+        "n_valid": 53,
+        "n_live": 37
       }
     }
   }
