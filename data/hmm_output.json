@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 18:42 UTC",
+  "generated_at": "2026-12-24 00:40 UTC",
   "latest_date": "2026-12-22",
   "btc_close": 47983.52,
   "btc_ma20": 46623.92,
@@ -874,11 +874,11 @@
     }
   ],
   "ivr": {
-    "hvr": 60.4,
-    "hv_30d": 94.1,
-    "hv_10d": 95.5,
+    "hvr": 65.2,
+    "hv_30d": 97.3,
+    "hv_10d": 101.8,
     "vol_trend": "stable",
-    "ivr_label": "Elevated (60)",
+    "ivr_label": "Elevated (65)",
     "premium_quality": "good",
     "sell_strategy": "Good zone \u2014 sell Chop/Bull",
     "hv_52w_high": 120.7,
@@ -890,11 +890,11 @@
       "name": "Covered Call (Bear)",
       "score": 90,
       "pct": 44.1,
-      "action": "Sell covered call 3\u20135% OTM \u2014 Bear day 7, HVR 60",
+      "action": "Sell covered call 3\u20135% OTM \u2014 Bear day 7, HVR 65",
       "reasons": [
         "Bear regime day 7 \u2014 ideal for covered calls",
         "Established Bear \u2014 call premium maximised",
-        "HVR 60 \u2014 call premium good",
+        "HVR 65 \u2014 call premium good",
         "Bear prob 95% \u2014 downside protection confirmed"
       ],
       "best_when": "Bear regime + HVR > 70 + hold MSTR shares",
@@ -907,7 +907,7 @@
       "pct": 22.1,
       "action": "Possible \u2014 sell 30 DTE put while IV still elevated, plan to close at 50% profit",
       "reasons": [
-        "HVR 60 \u2014 30\u201345 DTE options priced attractively",
+        "HVR 65 \u2014 30\u201345 DTE options priced attractively",
         "Vol stable \u2014 30\u201345 DTE premium will decay without immediate crush"
       ],
       "best_when": "Bear just ended, HVR still elevated, sell 30\u201345 DTE",
@@ -920,7 +920,7 @@
       "pct": 12.3,
       "action": "Skip \u2014 IVR conditions not met",
       "reasons": [
-        "HVR 60 in ideal 50\u201370 sweet spot",
+        "HVR 65 in ideal 50\u201370 sweet spot",
         "Bear regime \u2014 IVR filter says wait regardless of score",
         "Vol stable \u2014 premium holding",
         "Capped \u2014 Bear regime overrides IVR filter for puts"
@@ -949,7 +949,7 @@
       "action": "Not applicable \u2014 regime not transitioning",
       "reasons": [
         "Bear prob falling 5%",
-        "HVR 60 in sweet spot \u2014 premium still juicy"
+        "HVR 65 in sweet spot \u2014 premium still juicy"
       ],
       "best_when": "Bear prob falling 78%\u219245%, HVR 50\u201370",
       "recommended": false
@@ -959,119 +959,73 @@
     "available": true,
     "backtest_days": 365,
     "forward_window": 5,
-    "total_observations": 258,
+    "total_observations": 260,
     "cc_otm_pct": 10.0,
-    "baseline_put_wr_pct": 43.8,
-    "baseline_cc_wr_pct": 89.1,
+    "baseline_put_wr_pct": 44.2,
+    "baseline_cc_wr_pct": 88.8,
     "summary": [
       {
         "id": 5,
         "name": "Calendar Premium",
-        "wins": 29,
+        "wins": 31,
         "losses": 26,
         "skips": 203,
-        "win_rate_pct": 52.7,
-        "avg_fwd_return": -1.29,
-        "sample_size": 55,
-        "baseline_wr_pct": 43.8,
-        "edge_pp": 8.9
+        "win_rate_pct": 54.4,
+        "avg_fwd_return": -0.84,
+        "sample_size": 57,
+        "baseline_wr_pct": 44.2,
+        "edge_pp": 10.2
       },
       {
         "id": 4,
         "name": "Put Spread (Transition)",
         "wins": 78,
         "losses": 85,
-        "skips": 95,
+        "skips": 97,
         "win_rate_pct": 47.9,
         "avg_fwd_return": -0.75,
         "sample_size": 163,
-        "baseline_wr_pct": 43.8,
-        "edge_pp": 4.1
+        "baseline_wr_pct": 44.2,
+        "edge_pp": 3.7
+      },
+      {
+        "id": 2,
+        "name": "IVR Filter",
+        "wins": 71,
+        "losses": 86,
+        "skips": 103,
+        "win_rate_pct": 45.2,
+        "avg_fwd_return": -0.78,
+        "sample_size": 157,
+        "baseline_wr_pct": 44.2,
+        "edge_pp": 1.0
       },
       {
         "id": 1,
         "name": "Chop Transition",
         "wins": 23,
         "losses": 28,
-        "skips": 207,
+        "skips": 209,
         "win_rate_pct": 45.1,
         "avg_fwd_return": -3.02,
         "sample_size": 51,
-        "baseline_wr_pct": 43.8,
-        "edge_pp": 1.3
-      },
-      {
-        "id": 2,
-        "name": "IVR Filter",
-        "wins": 70,
-        "losses": 86,
-        "skips": 102,
-        "win_rate_pct": 44.9,
-        "avg_fwd_return": -0.84,
-        "sample_size": 156,
-        "baseline_wr_pct": 43.8,
-        "edge_pp": 1.1
+        "baseline_wr_pct": 44.2,
+        "edge_pp": 0.9
       },
       {
         "id": 3,
         "name": "Covered Call (Bear)",
         "wins": 111,
-        "losses": 14,
-        "skips": 133,
-        "win_rate_pct": 88.8,
-        "avg_fwd_return": -1.56,
-        "sample_size": 125,
-        "baseline_wr_pct": 89.1,
-        "edge_pp": -0.3
+        "losses": 15,
+        "skips": 134,
+        "win_rate_pct": 88.1,
+        "avg_fwd_return": -1.43,
+        "sample_size": 126,
+        "baseline_wr_pct": 88.8,
+        "edge_pp": -0.7
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-03",
-        "state": "Chop",
-        "bear_prob": 0.033,
-        "hvr": 14.4,
-        "fwd_return": -10.74,
-        "mstr_up": false,
-        "top_approach": 4,
-        "scores": {
-          "4": 65,
-          "1": 60,
-          "5": 55,
-          "2": 40,
-          "3": 25
-        },
-        "pcts": {
-          "4": 26.5,
-          "1": 24.5,
-          "5": 22.4,
-          "2": 16.3,
-          "3": 10.2
-        }
-      },
-      {
-        "date": "2026-11-04",
-        "state": "Bear",
-        "bear_prob": 0.988,
-        "hvr": 16.9,
-        "fwd_return": -14.16,
-        "mstr_up": false,
-        "top_approach": 3,
-        "scores": {
-          "3": 60,
-          "4": 25,
-          "5": 20,
-          "2": 15,
-          "1": 0
-        },
-        "pcts": {
-          "3": 50.0,
-          "4": 20.8,
-          "5": 16.7,
-          "2": 12.5,
-          "1": 0.0
-        }
-      },
       {
         "date": "2026-11-05",
         "state": "Bear",
@@ -1715,6 +1669,52 @@
           "1": 10.0,
           "4": 0.0
         }
+      },
+      {
+        "date": "2026-12-15",
+        "state": "Bull",
+        "bear_prob": 0.001,
+        "hvr": 59.1,
+        "fwd_return": 8.37,
+        "mstr_up": true,
+        "top_approach": 2,
+        "scores": {
+          "2": 90,
+          "5": 45,
+          "3": 25,
+          "1": 15,
+          "4": 15
+        },
+        "pcts": {
+          "2": 47.4,
+          "5": 23.7,
+          "3": 13.2,
+          "1": 7.9,
+          "4": 7.9
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "state": "Bear",
+        "bear_prob": 0.935,
+        "hvr": 56.7,
+        "fwd_return": 14.51,
+        "mstr_up": true,
+        "top_approach": 3,
+        "scores": {
+          "3": 75,
+          "5": 45,
+          "2": 25,
+          "4": 25,
+          "1": 15
+        },
+        "pcts": {
+          "3": 40.5,
+          "5": 24.3,
+          "2": 13.5,
+          "4": 13.5,
+          "1": 8.1
+        }
       }
     ]
   },
@@ -1722,8 +1722,8 @@
     "signal": "ORANGE",
     "action": "No new puts \u2014 covered call viable if you hold shares",
     "strike_adj": "Covered call 4\u20136% OTM",
-    "caution": "Bear day 7. \u2705 HVR 60 \u2014 premium elevated",
-    "covered_call": "\ud83d\udfe1 Covered call viable \u2014 HVR 60",
-    "ivr_note": "\u2705 HVR 60 \u2014 premium elevated"
+    "caution": "Bear day 7. \u2705 HVR 65 \u2014 premium elevated",
+    "covered_call": "\ud83d\udfe1 Covered call viable \u2014 HVR 65",
+    "ivr_note": "\u2705 HVR 65 \u2014 premium elevated"
   }
 }
